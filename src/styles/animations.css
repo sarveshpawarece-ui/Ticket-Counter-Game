@@ -1,0 +1,172 @@
+@keyframes screenFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes customerEnter {
+  0% {
+    opacity: 0;
+    transform: translateX(42px) scale(0.86);
+  }
+  70% {
+    opacity: 1;
+    transform: translateX(-4px) scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes customerLeaveHappy {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  40% {
+    opacity: 1;
+    transform: translateY(-18px) scale(1.08);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-48px, -34px) scale(0.8);
+  }
+}
+
+@keyframes customerLeaveAngry {
+  0% {
+    opacity: 1;
+    transform: translateX(0) rotate(0deg);
+  }
+  20% {
+    transform: translateX(-6px) rotate(-4deg);
+  }
+  40% {
+    transform: translateX(6px) rotate(4deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(36px) scale(0.82);
+  }
+}
+
+@keyframes ticketPopFly {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 10px) scale(0.6) rotate(-10deg);
+  }
+  30% {
+    opacity: 1;
+    transform: translate(-50%, -18px) scale(1.12) rotate(4deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -52px) scale(0.95) rotate(-4deg);
+  }
+}
+
+@keyframes scorePopUp {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.75);
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.15);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+}
+
+@keyframes shakeHorizontal {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-7px); }
+  40% { transform: translateX(7px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+}
+
+@keyframes shakeMild {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-2px) rotate(-1deg); }
+  75% { transform: translateX(2px) rotate(1deg); }
+}
+
+@keyframes pulseCorrect {
+  0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.5); }
+  70% { box-shadow: 0 0 0 12px rgba(34, 197, 94, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+}
+
+@keyframes floatTicket {
+  0%, 100% { transform: translate(274px, 118px) rotate(-12deg); }
+  50% { transform: translate(274px, 110px) rotate(-6deg); }
+}
+
+@keyframes bulbBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+.customer-enter {
+  animation: customerEnter 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.customer-leave-happy {
+  animation: customerLeaveHappy 0.68s ease-in forwards;
+  pointer-events: none;
+}
+
+.customer-leave-angry {
+  animation: customerLeaveAngry 0.65s ease-in forwards;
+  pointer-events: none;
+}
+
+.issued-ticket-pop {
+  animation: ticketPopFly 0.7s ease-out forwards;
+}
+
+.score-pop {
+  animation: scorePopUp 0.72s ease-out forwards;
+}
+
+.panel-wrong,
+.heart-lost-shake {
+  animation: shakeHorizontal 0.42s ease-in-out;
+}
+
+.panel-correct {
+  animation: pulseCorrect 0.65s ease-out;
+}
+
+.shake-mild {
+  animation: shakeMild 0.28s infinite ease-in-out;
+}
+
+.float-ticket {
+  animation: floatTicket 2.6s ease-in-out infinite;
+}
+
+.bulb-even {
+  animation: bulbBlink 1.2s infinite ease-in-out;
+}
+
+.bulb-odd {
+  animation: bulbBlink 1.2s 0.6s infinite ease-in-out;
+}
+
+.twinkle-1 {
+  animation: bulbBlink 2s infinite ease-in-out;
+}
+
+.twinkle-2 {
+  animation: bulbBlink 2.4s 0.8s infinite ease-in-out;
+}
